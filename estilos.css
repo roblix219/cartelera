@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: "Story Script";
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Story Script";
+    background: #0f172a;
+    color: white;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    color: #f8fafc;
+    font-size: 36px;
+}
+
+.header span{
+    color: rgb(255, 134, 34);
+    font-size: 36px;
+}
+
+.header p {
+    color: #94a3b8;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(170px, 1fr));
+    gap: 25px;
+}
+
+.movie-card {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-card h3 {
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+
+    color: #f8fafc;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #f59e0b;
+    color: #111827;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #fbbf24;
+}
+
+#btnRemove {
+    background: #64748b;
+    color: white;
+}
+
+#btnRemove:hover {
+    background: #475569;
+}
+
+#movieCount {
+
+    margin-top: 25px;
+    color: #f59e0b;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f5b000;
+    border-radius: 12px;
+    border: 1px dashed #64748b; 
+}
+
+.empty-message h2{
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.empty-message p{
+    color: #216cc7;
+}
+
+@media (max-width: 500px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .movie-card img {
+        height: 220px;
+    }
+
+   
+}
+
